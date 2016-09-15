@@ -9,3 +9,5 @@ Now when apply button is clicked, the cropped picture is displayed in the main w
 ![](https://s22.postimg.org/s2ou502yp/Capture3.jpg)
 
 2.) In the 2nd part, we have reconstructed a vidoe using the Key Frame technique. For this we,downloaded soccer videos  from youtube and then edited and split the videos using ffmpeg. The keyframe of the video was then detected with the help of MainFrameDetection. Once the keyframe has been detected, we the reconstructed  new video using the key frames. 
+
+![](https://s14.postimg.org/45klegh7l/14302723_1307482215929523_420662669_n.jpg)
