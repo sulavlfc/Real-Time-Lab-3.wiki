@@ -1,0 +1,3 @@
+Welcome to the Real-Time-Lab-3 wiki!
+This lab is divided into 2 parts : 
+1.) In the first part , we've used Microsoft Cognitive Services for emotion analysis of face captured through webcam. When program is executed a window appears with two buttons "Open Camera" and "Find Emotions". When "Open Camera" button is clicked, it opens Windows Camera App where we take picture and crop the face area with size 200 x 200 pixels. Now when apply button is clicked, the cropped picture is displayed in the main window and the same image is sent to Microsoft Cognitive Services for emotion analysis. The result obtained after emotion analysis are different types of emotions and their probability value. 
